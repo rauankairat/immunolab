@@ -167,11 +167,11 @@ export default async function Home() {
               </div>
               <div className={styles.resultRows}>
                 {[
-                  { name: "Cat dander (Fel d 1)", val: 3.8, unit: "kU/L", level: "High", pct: 76 },
-                  { name: "House dust mite (Der p 1)", val: 2.1, unit: "kU/L", level: "Moderate", pct: 42 },
-                  { name: "Birch pollen (Bet v 1)", val: 0.4, unit: "kU/L", level: "Low", pct: 8 },
-                  { name: "Peanut (Ara h 2)", val: 0.1, unit: "kU/L", level: "Negative", pct: 2 },
-                  { name: "Mold (Alternaria)", val: 1.6, unit: "kU/L", level: "Moderate", pct: 32 },
+                  { name: "Cat dander (Fel d 1)", val: 0.2, unit: "kU/L", level: "Negative", pct: 4 },
+                  { name: "House dust mite (Der p 1)", val: 4.3, unit: "kU/L", level: "High", pct: 86 },
+                  { name: "Birch pollen (Bet v 1)", val: 2.7, unit: "kU/L", level: "Moderate", pct: 54 },
+                  { name: "Peanut (Ara h 2)", val: 1.2, unit: "kU/L", level: "Moderate", pct: 24 },
+                  { name: "Mold (Alternaria)", val: 0.5, unit: "kU/L", level: "Low", pct: 10 },
                 ].map((row) => (
                   <div key={row.name} className={styles.resultRow}>
                     <div className={styles.resultRowTop}>
