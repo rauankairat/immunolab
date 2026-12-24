@@ -21,7 +21,7 @@ type Labels = {
 };
 
 const medicalTeam: Person[] = [
-  { name: "Аида Темирбекована", role: "Директор",  image: null },
+  { name: "Аида Темирбековна", role: "Директор",  image: null },
   { name: "Ислямиева Сауле Нурхановна", role: "Медицинский представитель ",  image: "/team/lab4.jpeg" },
   { name: "Дунгешева Асель Байжумаевна", role: "Врач лаборант",      image: "/team/lab1.jpeg" },
   { name: "Сархытқан Кәбира", role: "Врач лаборант",      image: "/team/lab3.jpeg"  },
